@@ -1,0 +1,12 @@
+# Core dependencies
+tiktoken>=0.5.0
+
+# Optional but recommended for semantic search
+sentence-transformers>=2.2.0
+numpy>=1.24.0
+
+# For PDF support (optional)
+pdfplumber>=0.9.0
+
+# For document processing (optional)
+python-docx>=0.8.11

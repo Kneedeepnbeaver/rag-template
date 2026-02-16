@@ -1,0 +1,23 @@
+{
+  "appName": "RAG Desktop App",
+  "appId": "com.yourcompany.ragapp",
+  "productName": "RAG Desktop App",
+  "version": "1.0.0",
+  "description": "A customizable RAG desktop application template",
+  "author": "Your Name",
+  "license": "MIT",
+  "homepage": "https://yourwebsite.com",
+  "branding": {
+    "primaryColor": "#6366f1",
+    "accentColor": "#8b5cf6",
+    "logo": "resources/icon.png"
+  },
+  "features": {
+    "welcomeScreen": true,
+    "chatEnabled": true,
+    "analysisEnabled": true,
+    "importEnabled": true,
+    "libraryEnabled": true,
+    "settingsEnabled": true
+  }
+}

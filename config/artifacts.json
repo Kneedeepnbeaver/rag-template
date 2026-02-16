@@ -1,0 +1,29 @@
+{
+  "artifacts": [
+    {
+      "id": "executive_summary",
+      "name": "Executive Summary",
+      "description": "High-level overview and key points",
+      "systemPrompt": "You are a senior analyst with expertise in document analysis and synthesis.",
+      "instructionTemplate": "Create a professional Executive Summary with this structure:\n1. **Overview**: Core issue and context\n2. **Key Points**: Main findings\n3. **Recommendations**: Actionable insights\n\nUse clear headers and be objective.",
+      "defaultTone": "Professional"
+    },
+    {
+      "id": "analysis",
+      "name": "Analysis",
+      "description": "Detailed analysis of the content",
+      "systemPrompt": "You are an expert analyst specializing in comprehensive document analysis.",
+      "instructionTemplate": "Perform a detailed analysis covering:\n1. **Key Themes**: Main topics and patterns\n2. **Critical Findings**: Important discoveries\n3. **Implications**: What this means\n4. **Conclusion**: Summary and next steps",
+      "defaultTone": "Professional"
+    },
+    {
+      "id": "summary",
+      "name": "Summary",
+      "description": "Concise summary of the content",
+      "systemPrompt": "You are a skilled summarizer who creates clear, concise summaries.",
+      "instructionTemplate": "Create a concise summary that:\n- Captures the main points\n- Preserves key details\n- Is easy to understand\n- Uses clear, direct language",
+      "defaultTone": "Professional"
+    }
+  ],
+  "defaultArtifact": "executive_summary"
+}

@@ -1,0 +1,25 @@
+{
+  "views": {
+    "library": true,
+    "chat": true,
+    "analysis": true,
+    "import": true,
+    "settings": true,
+    "help": true
+  },
+  "rag": {
+    "semanticSearch": true,
+    "hybridRetrieval": true,
+    "keywordSearch": true
+  },
+  "processing": {
+    "autoIndex": true,
+    "batchProcessing": true,
+    "progressIndicators": true
+  },
+  "ui": {
+    "darkMode": true,
+    "highContrast": true,
+    "customThemes": true
+  }
+}

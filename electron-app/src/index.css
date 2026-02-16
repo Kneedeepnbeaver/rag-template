@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --color-brand-primary: var(--color-primary);
+  --color-brand-accent: var(--color-accent);
+}
+
+@layer base {
+
+  :root {
+    --color-primary: #6366f1;
+    /* indigo-500 */
+    --color-accent: #8b5cf6;
+    /* purple-500 */
+  }
+
+  html {
+    font-family: var(--font-sans);
+  }
+
+  body {
+    @apply antialiased overflow-hidden;
+  }
+
+  /* Window draggability for macOS */
+  .drag-region {
+    -webkit-app-region: drag;
+  }
+
+  /* Prevent dragging on interactive elements */
+  button,
+  input,
+  select,
+  textarea,
+  a,
+  [role="button"],
+  [role="tab"],
+  [role="menuitem"] {
+    -webkit-app-region: no-drag;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #4b5563;
+    border-radius: 5px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: #6b7280;
+  }
+
+  /* Dark mode scrollbar */
+  .dark ::-webkit-scrollbar-thumb {
+    background: #374151;
+  }
+
+  .dark ::-webkit-scrollbar-thumb:hover {
+    background-color: #4b5563;
+  }
+}
+
+/* High Contrast Modes */
+
+:root.high-contrast-light {
+  --color-primary: #0000ff;
+  --color-accent: #ff00ff;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+:root.high-contrast-light .glass-panel {
+  @apply bg-white border-2 border-black shadow-none;
+}
+
+:root.high-contrast-light button,
+:root.high-contrast-light input {
+  @apply border-2 border-black;
+}
+
+:root.high-contrast-dark {
+  --color-primary: #00ffff;
+  --color-accent: #ffff00;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+:root.high-contrast-dark .glass-panel {
+  @apply bg-black border-2 border-white shadow-none;
+}
+
+:root.high-contrast-dark button,
+:root.high-contrast-dark input,
+:root.high-contrast-dark select,
+:root.high-contrast-dark textarea {
+  @apply border-2 border-white;
+}
+
+/* Glassmorphism Utilities */
+.glass {
+  @apply bg-white/10 backdrop-blur-lg border border-white/20;
+}
+
+.glass-panel {
+  @apply bg-white dark:bg-gray-800 shadow-xl border border-gray-200 dark:border-gray-700 rounded-xl;
+}

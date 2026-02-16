@@ -1,0 +1,27 @@
+{
+  "patterns": {
+    "date": [
+      "\\d{4}-\\d{2}-\\d{2}",
+      "\\d{1,2}/\\d{1,2}/\\d{4}",
+      "(January|February|March|April|May|June|July|August|September|October|November|December)\\s+\\d{1,2},?\\s+\\d{4}"
+    ],
+    "email": [
+      "\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Z|a-z]{2,}\\b"
+    ],
+    "phone": [
+      "\\b\\d{3}[-.\\s]?\\d{3}[-.\\s]?\\d{4}\\b",
+      "\\b\\(\\d{3}\\)\\s?\\d{3}[-.\\s]?\\d{4}\\b"
+    ],
+    "identifier": [
+      "\\b[A-Z]{2,}\\s*\\d+\\b",
+      "\\bID[\\s:]+[A-Z0-9-]+\\b"
+    ]
+  },
+  "extraction": {
+    "enabled": true,
+    "extractDates": true,
+    "extractEmails": false,
+    "extractPhones": false,
+    "extractIdentifiers": true
+  }
+}
